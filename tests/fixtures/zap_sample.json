@@ -1,0 +1,12 @@
+{
+  "site": [
+    {
+      "@name": "http://127.0.0.1:3000",
+      "alerts": [
+        {"name": "Content Security Policy (CSP) Header Not Set", "riskcode": "2", "desc": "CSP отсутствует.", "reference": "https://owasp.org/csp", "cweid": "693"},
+        {"name": "Strict-Transport-Security Header Not Set", "riskcode": "1", "desc": "HSTS отсутствует.", "reference": "", "cweid": "319"},
+        {"name": "Cross-Domain Misconfiguration", "riskcode": "2", "desc": "CORS *.", "reference": "", "cweid": "264"}
+      ]
+    }
+  ]
+}

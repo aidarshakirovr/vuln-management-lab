@@ -1,0 +1,11 @@
+{
+  "Results": [
+    {
+      "Target": "bkimminich/juice-shop (debian 12)",
+      "Vulnerabilities": [
+        {"VulnerabilityID": "CVE-2024-0001", "PkgName": "libssl", "InstalledVersion": "3.0.1", "Severity": "CRITICAL", "Title": "OpenSSL RCE", "PrimaryURL": "https://nvd.nist.gov/CVE-2024-0001"},
+        {"VulnerabilityID": "CVE-2023-9999", "PkgName": "lodash", "InstalledVersion": "4.17.1", "Severity": "HIGH", "Title": "Prototype pollution", "PrimaryURL": "https://nvd.nist.gov/CVE-2023-9999"}
+      ]
+    }
+  ]
+}

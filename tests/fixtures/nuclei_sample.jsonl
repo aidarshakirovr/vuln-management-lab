@@ -1,0 +1,2 @@
+{"template-id":"missing-csp","info":{"name":"Missing Content-Security-Policy","severity":"medium","description":"CSP отсутствует","reference":["https://owasp.org/csp"]},"matched-at":"http://127.0.0.1:3000","host":"127.0.0.1:3000"}
+{"template-id":"tech-detect","info":{"name":"Express Detect","severity":"info","description":"Express","reference":[]},"matched-at":"http://127.0.0.1:3000","host":"127.0.0.1:3000"}

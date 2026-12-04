@@ -1,0 +1,231 @@
+severity,title,tool,cve,target,sla_days,due_date,reference,fingerprint
+Critical,CVE-2015-9235 в jsonwebtoken,trivy,CVE-2015-9235,Node.js:jsonwebtoken@0.1.0,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2015-9235,1a9d41f8259b
+Critical,CVE-2015-9235 в jsonwebtoken,trivy,CVE-2015-9235,Node.js:jsonwebtoken@0.4.0,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2015-9235,40fd08ac664f
+Critical,CVE-2019-10744 в lodash,trivy,CVE-2019-10744,Node.js:lodash@2.4.2,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2019-10744,eecc912a00cf
+Critical,CVE-2023-32314 в vm2,trivy,CVE-2023-32314,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2023-32314,565bd5a97034
+Critical,CVE-2023-37466 в vm2,trivy,CVE-2023-37466,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2023-37466,8044bfbd23b8
+Critical,CVE-2023-37903 в vm2,trivy,CVE-2023-37903,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2023-37903,1e9a0aceb5ae
+Critical,CVE-2023-46233 в crypto-js,trivy,CVE-2023-46233,Node.js:crypto-js@3.3.0,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2023-46233,dd3a29f85e52
+Critical,CVE-2024-34391 в libxmljs,trivy,CVE-2024-34391,Node.js:libxmljs@1.0.11,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2024-34391,56d70e99decb
+Critical,CVE-2024-34392 в libxmljs,trivy,CVE-2024-34392,Node.js:libxmljs@1.0.11,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2024-34392,2bb9fc8a7623
+Critical,CVE-2025-7783 в form-data,trivy,CVE-2025-7783,Node.js:form-data@2.3.3,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2025-7783,45d8d10fc943
+Critical,CVE-2026-100721 в vm2,trivy,CVE-2026-100721,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-100721,58552a2c25b1
+Critical,CVE-2026-101894 в decompress,trivy,CVE-2026-101894,Node.js:decompress@4.2.1,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-101894,939e94c320bb
+Critical,CVE-2026-106445 в handlebars,trivy,CVE-2026-106445,Node.js:handlebars@4.7.7,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-106445,5889260ff0ac
+Critical,CVE-2026-106446 в handlebars,trivy,CVE-2026-106446,Node.js:handlebars@4.7.7,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-106446,8c9c1d264ba5
+Critical,CVE-2026-137199 в cross-spawn,trivy,CVE-2026-137199,Node.js:cross-spawn@7.0.3,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-137199,247752b8576f
+Critical,CVE-2026-22709 в vm2,trivy,CVE-2026-22709,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-22709,0074f1dabaa2
+Critical,CVE-2026-24118 в vm2,trivy,CVE-2026-24118,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-24118,efb0107e5770
+Critical,CVE-2026-24120 в vm2,trivy,CVE-2026-24120,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-24120,7a3520c5031f
+Critical,CVE-2026-24781 в vm2,trivy,CVE-2026-24781,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-24781,cc39f620805b
+Critical,CVE-2026-26332 в vm2,trivy,CVE-2026-26332,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-26332,13e5ebeeb08b
+Critical,CVE-2026-26956 в vm2,trivy,CVE-2026-26956,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-26956,dd76b1552f47
+Critical,CVE-2026-33937 в handlebars,trivy,CVE-2026-33937,Node.js:handlebars@4.7.7,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-33937,8544ec4cc66f
+Critical,CVE-2026-43997 в vm2,trivy,CVE-2026-43997,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-43997,76a1e0f6c069
+Critical,CVE-2026-44005 в vm2,trivy,CVE-2026-44005,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-44005,5260ac28a4f8
+Critical,CVE-2026-44006 в vm2,trivy,CVE-2026-44006,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-44006,d4546507e9d1
+Critical,CVE-2026-44007 в vm2,trivy,CVE-2026-44007,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-44007,e16f78c2a2a1
+Critical,CVE-2026-44008 в vm2,trivy,CVE-2026-44008,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-44008,addd2b26954c
+Critical,CVE-2026-44009 в vm2,trivy,CVE-2026-44009,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-44009,5f39fdca5237
+Critical,CVE-2026-45411 в vm2,trivy,CVE-2026-45411,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-45411,d57e599f7b14
+Critical,CVE-2026-47131 в vm2,trivy,CVE-2026-47131,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-47131,8bc4bf532afc
+Critical,CVE-2026-47137 в vm2,trivy,CVE-2026-47137,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-47137,fb4e747fe74e
+Critical,CVE-2026-47140 в vm2,trivy,CVE-2026-47140,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-47140,216676daaecc
+Critical,CVE-2026-47208 в vm2,trivy,CVE-2026-47208,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-47208,83fec8ae9981
+Critical,CVE-2026-47210 в vm2,trivy,CVE-2026-47210,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-47210,d60b96c661dc
+Critical,CVE-2026-47686 в vm2,trivy,CVE-2026-47686,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-47686,0c6ef4f6c6b7
+Critical,CVE-2026-47698 в vm2,trivy,CVE-2026-47698,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-47698,5ab46b357a01
+Critical,CVE-2026-53486 в decompress,trivy,CVE-2026-53486,Node.js:decompress@4.2.1,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-53486,7de26de89c84
+Critical,CVE-2026-59873 в tar,trivy,CVE-2026-59873,Node.js:tar@4.4.19,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-59873,1cf03c972947
+Critical,CVE-2026-59873 в tar,trivy,CVE-2026-59873,Node.js:tar@6.2.1,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-59873,200692502b8b
+Critical,CVE-2026-69240 в sequelize,trivy,CVE-2026-69240,Node.js:sequelize@6.37.3,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-69240,7a52e861268a
+Critical,CVE-2026-71851 в crypto-js,trivy,CVE-2026-71851,Node.js:crypto-js@3.3.0,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-71851,fd227eecb023
+Critical,CVE-2026-90711 в proxy-addr,trivy,CVE-2026-90711,Node.js:proxy-addr@2.0.7,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-90711,1d0a5a689c2b
+Critical,CVE-2026-92934 в vm2,trivy,CVE-2026-92934,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-92934,48a07e7bcd89
+Critical,CVE-2026-92946 в vm2,trivy,CVE-2026-92946,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-92946,9e6f8b7f9286
+Critical,CVE-2026-92947 в vm2,trivy,CVE-2026-92947,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-92947,0c9ed96f6b16
+Critical,CVE-2026-92948 в vm2,trivy,CVE-2026-92948,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-92948,31475c9d2cbe
+Critical,CVE-2026-92951 в vm2,trivy,CVE-2026-92951,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-92951,b1a9f5b972dd
+Critical,CVE-2026-92955 в vm2,trivy,CVE-2026-92955,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-92955,a047273223c0
+Critical,CVE-2026-92957 в vm2,trivy,CVE-2026-92957,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-92957,7ced77cf6104
+Critical,CVE-2026-93605 в vm2,trivy,CVE-2026-93605,Node.js:vm2@3.9.17,7,2026-12-11,https://avd.aquasec.com/nvd/cve-2026-93605,f65187c5a4bf
+Critical,GHSA-5mrr-rgp6-x4gr в marsdb,trivy,GHSA-5mrr-rgp6-x4gr,Node.js:marsdb@0.6.11,7,2026-12-11,https://github.com/advisories/GHSA-5mrr-rgp6-x4gr,a754fa09a603
+Critical,GHSA-m5w8-4gq2-6f8x в vm2,trivy,GHSA-m5w8-4gq2-6f8x,Node.js:vm2@3.9.17,7,2026-12-11,https://github.com/advisories/GHSA-m5w8-4gq2-6f8x,e1ccd2baff56
+High,CVE-2016-1000223 в jws,trivy,CVE-2016-1000223,Node.js:jws@0.2.6,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2016-1000223,92575e35c13b
+High,CVE-2017-18214 в moment,trivy,CVE-2017-18214,Node.js:moment@2.0.0,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2017-18214,d65d5fbc2a6b
+High,CVE-2018-16487 в lodash,trivy,CVE-2018-16487,Node.js:lodash@2.4.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2018-16487,0d29bbca6fb7
+High,CVE-2020-15084 в express-jwt,trivy,CVE-2020-15084,Node.js:express-jwt@0.1.3,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2020-15084,336eb0d3335b
+High,CVE-2020-8203 в lodash.set,trivy,CVE-2020-8203,Node.js:lodash.set@4.3.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2020-8203,e128b213599d
+High,CVE-2021-23337 в lodash,trivy,CVE-2021-23337,Node.js:lodash@2.4.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2021-23337,cc6cd2c3c06f
+High,CVE-2022-23539 в jsonwebtoken,trivy,CVE-2022-23539,Node.js:jsonwebtoken@0.1.0,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2022-23539,aa9c82d93f84
+High,CVE-2022-23539 в jsonwebtoken,trivy,CVE-2022-23539,Node.js:jsonwebtoken@0.4.0,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2022-23539,33247bf641c6
+High,CVE-2022-24785 в moment,trivy,CVE-2022-24785,Node.js:moment@2.0.0,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2022-24785,1c5a6c29c4ff
+High,CVE-2022-25881 в http-cache-semantics,trivy,CVE-2022-25881,Node.js:http-cache-semantics@3.8.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2022-25881,94eee9a37412
+High,CVE-2022-25887 в sanitize-html,trivy,CVE-2022-25887,Node.js:sanitize-html@1.4.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2022-25887,0f9729ebf745
+High,CVE-2024-12905 в tar-fs,trivy,CVE-2024-12905,Node.js:tar-fs@2.1.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2024-12905,52f585f19613
+High,CVE-2024-21538 в cross-spawn,trivy,CVE-2024-21538,Node.js:cross-spawn@7.0.3,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2024-21538,ac84eb5176f2
+High,CVE-2024-29415 в ip,trivy,CVE-2024-29415,Node.js:ip@2.0.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2024-29415,e186ff683c95
+High,CVE-2024-37890 в ws,trivy,CVE-2024-37890,Node.js:ws@7.4.6,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2024-37890,9a5add172719
+High,CVE-2024-4068 в braces,trivy,CVE-2024-4068,Node.js:braces@2.3.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2024-4068,f94857507faf
+High,CVE-2024-45296 в path-to-regexp,trivy,CVE-2024-45296,Node.js:path-to-regexp@0.1.7,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2024-45296,b2181d5ba4c1
+High,CVE-2024-45590 в body-parser,trivy,CVE-2024-45590,Node.js:body-parser@1.20.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2024-45590,ff92cfaa46e8
+High,CVE-2024-52798 в path-to-regexp,trivy,CVE-2024-52798,Node.js:path-to-regexp@0.1.7,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2024-52798,c399770b5cdf
+High,CVE-2025-12758 в validator,trivy,CVE-2025-12758,Node.js:validator@13.12.0,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-12758,895b67661348
+High,CVE-2025-25341 в libxmljs,trivy,CVE-2025-25341,Node.js:libxmljs@1.0.11,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-25341,d3b9c2be4051
+High,CVE-2025-47935 в multer,trivy,CVE-2025-47935,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-47935,6cff6859dec7
+High,CVE-2025-47944 в multer,trivy,CVE-2025-47944,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-47944,fd276c845d7c
+High,CVE-2025-48387 в tar-fs,trivy,CVE-2025-48387,Node.js:tar-fs@2.1.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-48387,59e216de51fa
+High,CVE-2025-48997 в multer,trivy,CVE-2025-48997,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-48997,f1433bffd9bb
+High,CVE-2025-59343 в tar-fs,trivy,CVE-2025-59343,Node.js:tar-fs@2.1.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-59343,d4635b049cff
+High,CVE-2025-64756 в glob,trivy,CVE-2025-64756,Node.js:glob@10.4.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-64756,5886bf04cf57
+High,CVE-2025-65945 в jws,trivy,CVE-2025-65945,Node.js:jws@0.2.6,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-65945,6b9b836aa3c1
+High,CVE-2025-69421 в libssl1.1,trivy,CVE-2025-69421,bkimminich/juice-shop:v17.1.1 (debian 11.10):libssl1.1@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-69421,c9c0fe9b21d2
+High,CVE-2025-69421 в openssl,trivy,CVE-2025-69421,bkimminich/juice-shop:v17.1.1 (debian 11.10):openssl@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-69421,2555d0a8cf0d
+High,CVE-2025-7338 в multer,trivy,CVE-2025-7338,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2025-7338,6f1894a395df
+High,CVE-2026-100722 в vm2,trivy,CVE-2026-100722,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-100722,f41400c0fd1e
+High,CVE-2026-102276 в brace-expansion,trivy,CVE-2026-102276,Node.js:brace-expansion@1.1.11,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-102276,9ab6128c4789
+High,CVE-2026-102276 в brace-expansion,trivy,CVE-2026-102276,Node.js:brace-expansion@2.0.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-102276,365cd508db59
+High,CVE-2026-102278 в brace-expansion,trivy,CVE-2026-102278,Node.js:brace-expansion@1.1.11,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-102278,2d6ca282565b
+High,CVE-2026-102278 в brace-expansion,trivy,CVE-2026-102278,Node.js:brace-expansion@2.0.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-102278,159ffed1efa9
+High,CVE-2026-107494 в libssl1.1,trivy,CVE-2026-107494,bkimminich/juice-shop:v17.1.1 (debian 11.10):libssl1.1@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-107494,52666c40a99b
+High,CVE-2026-107494 в openssl,trivy,CVE-2026-107494,bkimminich/juice-shop:v17.1.1 (debian 11.10):openssl@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-107494,ca58fba4fd5b
+High,CVE-2026-111181 в body-parser,trivy,CVE-2026-111181,Node.js:body-parser@1.20.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-111181,298a51ba8aca
+High,CVE-2026-118664 в decode-uri-component,trivy,CVE-2026-118664,Node.js:decode-uri-component@0.2.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-118664,be8aa15f505b
+High,CVE-2026-12143 в form-data,trivy,CVE-2026-12143,Node.js:form-data@2.3.3,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-12143,93e41b3ac2eb
+High,CVE-2026-124709 в libssl1.1,trivy,CVE-2026-124709,bkimminich/juice-shop:v17.1.1 (debian 11.10):libssl1.1@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-124709,e013fce0cab9
+High,CVE-2026-124709 в openssl,trivy,CVE-2026-124709,bkimminich/juice-shop:v17.1.1 (debian 11.10):openssl@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-124709,195f7ad5e1e1
+High,CVE-2026-13149 в brace-expansion,trivy,CVE-2026-13149,Node.js:brace-expansion@1.1.11,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-13149,61fa24ccbce8
+High,CVE-2026-13149 в brace-expansion,trivy,CVE-2026-13149,Node.js:brace-expansion@2.0.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-13149,eb87cfb9e5fd
+High,CVE-2026-137200 в engine.io,trivy,CVE-2026-137200,Node.js:engine.io@4.1.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-137200,bda224e9d846
+High,CVE-2026-140009 в ws,trivy,CVE-2026-140009,Node.js:ws@7.4.6,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140009,87988bcc5e73
+High,CVE-2026-140009 в ws,trivy,CVE-2026-140009,Node.js:ws@8.17.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140009,babaa3db374b
+High,CVE-2026-140230 в tar,trivy,CVE-2026-140230,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140230,2b11fa1e56d2
+High,CVE-2026-140230 в tar,trivy,CVE-2026-140230,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140230,844c5ca4012e
+High,CVE-2026-140231 в tar,trivy,CVE-2026-140231,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140231,82b1296059ee
+High,CVE-2026-140231 в tar,trivy,CVE-2026-140231,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140231,2e4ad6d565b4
+High,CVE-2026-140234 в tar,trivy,CVE-2026-140234,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140234,1e3639a48b63
+High,CVE-2026-140234 в tar,trivy,CVE-2026-140234,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140234,69fd88f37772
+High,CVE-2026-140236 в tar,trivy,CVE-2026-140236,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140236,efe65887b06f
+High,CVE-2026-140236 в tar,trivy,CVE-2026-140236,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140236,8df83d7cf0f2
+High,CVE-2026-140238 в tar,trivy,CVE-2026-140238,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140238,5131c8ebb522
+High,CVE-2026-140238 в tar,trivy,CVE-2026-140238,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140238,2280f77d5a12
+High,CVE-2026-140239 в tar,trivy,CVE-2026-140239,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140239,dd9a4f12bd42
+High,CVE-2026-140239 в tar,trivy,CVE-2026-140239,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140239,8163c44ecfd6
+High,CVE-2026-140240 в tar,trivy,CVE-2026-140240,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140240,04a4ade4739b
+High,CVE-2026-140240 в tar,trivy,CVE-2026-140240,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140240,d7cf2aae5938
+High,CVE-2026-140244 в tar,trivy,CVE-2026-140244,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140244,50367f073b81
+High,CVE-2026-140244 в tar,trivy,CVE-2026-140244,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140244,7c41f5e6fcc3
+High,CVE-2026-140246 в tar,trivy,CVE-2026-140246,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140246,f652ccf8a82b
+High,CVE-2026-140246 в tar,trivy,CVE-2026-140246,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140246,a919d91c76f4
+High,CVE-2026-140247 в tar,trivy,CVE-2026-140247,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140247,744eca403d1d
+High,CVE-2026-140247 в tar,trivy,CVE-2026-140247,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-140247,66d9335f35be
+High,CVE-2026-14257 в brace-expansion,trivy,CVE-2026-14257,Node.js:brace-expansion@1.1.11,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-14257,e43f3f7b1e88
+High,CVE-2026-14257 в brace-expansion,trivy,CVE-2026-14257,Node.js:brace-expansion@2.0.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-14257,66b1975dca67
+High,CVE-2026-2359 в multer,trivy,CVE-2026-2359,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-2359,40caef886461
+High,CVE-2026-23745 в tar,trivy,CVE-2026-23745,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-23745,286664797def
+High,CVE-2026-23745 в tar,trivy,CVE-2026-23745,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-23745,6a3ad2610805
+High,CVE-2026-23950 в tar,trivy,CVE-2026-23950,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-23950,17eb35190996
+High,CVE-2026-23950 в tar,trivy,CVE-2026-23950,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-23950,2f852cf3ed31
+High,CVE-2026-24842 в tar,trivy,CVE-2026-24842,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-24842,ab9960c86f73
+High,CVE-2026-24842 в tar,trivy,CVE-2026-24842,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-24842,f868f0f675cd
+High,CVE-2026-26960 в tar,trivy,CVE-2026-26960,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-26960,f5464dbcd752
+High,CVE-2026-26960 в tar,trivy,CVE-2026-26960,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-26960,4198f7f668e2
+High,CVE-2026-26996 в minimatch,trivy,CVE-2026-26996,Node.js:minimatch@3.0.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-26996,6602b359a726
+High,CVE-2026-26996 в minimatch,trivy,CVE-2026-26996,Node.js:minimatch@3.0.8,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-26996,d9ab7dd15e87
+High,CVE-2026-26996 в minimatch,trivy,CVE-2026-26996,Node.js:minimatch@3.1.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-26996,33c6a10a1df6
+High,CVE-2026-26996 в minimatch,trivy,CVE-2026-26996,Node.js:minimatch@5.1.6,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-26996,4d37f5dd2af8
+High,CVE-2026-26996 в minimatch,trivy,CVE-2026-26996,Node.js:minimatch@9.0.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-26996,bcb5b75949ca
+High,CVE-2026-27903 в minimatch,trivy,CVE-2026-27903,Node.js:minimatch@3.0.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27903,a55ae1af6a77
+High,CVE-2026-27903 в minimatch,trivy,CVE-2026-27903,Node.js:minimatch@3.0.8,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27903,a7c6ec750885
+High,CVE-2026-27903 в minimatch,trivy,CVE-2026-27903,Node.js:minimatch@3.1.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27903,9a8c8bfbb984
+High,CVE-2026-27903 в minimatch,trivy,CVE-2026-27903,Node.js:minimatch@5.1.6,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27903,d7b24c02ebe3
+High,CVE-2026-27903 в minimatch,trivy,CVE-2026-27903,Node.js:minimatch@9.0.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27903,5cfaae56369f
+High,CVE-2026-27904 в minimatch,trivy,CVE-2026-27904,Node.js:minimatch@3.0.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27904,22e3220a7d32
+High,CVE-2026-27904 в minimatch,trivy,CVE-2026-27904,Node.js:minimatch@3.0.8,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27904,f08f12032ef9
+High,CVE-2026-27904 в minimatch,trivy,CVE-2026-27904,Node.js:minimatch@3.1.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27904,8bfef737b09c
+High,CVE-2026-27904 в minimatch,trivy,CVE-2026-27904,Node.js:minimatch@5.1.6,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27904,84a0342a4a0c
+High,CVE-2026-27904 в minimatch,trivy,CVE-2026-27904,Node.js:minimatch@9.0.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-27904,08afa5ad8a32
+High,CVE-2026-28387 в libssl1.1,trivy,CVE-2026-28387,bkimminich/juice-shop:v17.1.1 (debian 11.10):libssl1.1@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-28387,696c986ac541
+High,CVE-2026-28387 в openssl,trivy,CVE-2026-28387,bkimminich/juice-shop:v17.1.1 (debian 11.10):openssl@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-28387,1045ea90c623
+High,CVE-2026-28388 в libssl1.1,trivy,CVE-2026-28388,bkimminich/juice-shop:v17.1.1 (debian 11.10):libssl1.1@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-28388,cbee82ea4a66
+High,CVE-2026-28388 в openssl,trivy,CVE-2026-28388,bkimminich/juice-shop:v17.1.1 (debian 11.10):openssl@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-28388,869284804467
+High,CVE-2026-28389 в libssl1.1,trivy,CVE-2026-28389,bkimminich/juice-shop:v17.1.1 (debian 11.10):libssl1.1@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-28389,4ab237619f19
+High,CVE-2026-28389 в openssl,trivy,CVE-2026-28389,bkimminich/juice-shop:v17.1.1 (debian 11.10):openssl@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-28389,76d84f06c542
+High,CVE-2026-28390 в libssl1.1,trivy,CVE-2026-28390,bkimminich/juice-shop:v17.1.1 (debian 11.10):libssl1.1@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-28390,e0a408ae7a3f
+High,CVE-2026-28390 в openssl,trivy,CVE-2026-28390,bkimminich/juice-shop:v17.1.1 (debian 11.10):openssl@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-28390,96f4886f14dc
+High,CVE-2026-29786 в tar,trivy,CVE-2026-29786,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-29786,ff5142688c3b
+High,CVE-2026-29786 в tar,trivy,CVE-2026-29786,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-29786,1bf9ee109318
+High,CVE-2026-30951 в sequelize,trivy,CVE-2026-30951,Node.js:sequelize@6.37.3,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-30951,0d92762a5f6f
+High,CVE-2026-31802 в tar,trivy,CVE-2026-31802,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-31802,7f6815437c2c
+High,CVE-2026-31802 в tar,trivy,CVE-2026-31802,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-31802,fd945191e323
+High,CVE-2026-3304 в multer,trivy,CVE-2026-3304,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-3304,585ee8d1a312
+High,CVE-2026-33151 в socket.io-parser,trivy,CVE-2026-33151,Node.js:socket.io-parser@4.0.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-33151,a255bcb25466
+High,CVE-2026-33671 в picomatch,trivy,CVE-2026-33671,Node.js:picomatch@2.3.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-33671,c67b33d3b8cd
+High,CVE-2026-33938 в handlebars,trivy,CVE-2026-33938,Node.js:handlebars@4.7.7,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-33938,692802b5b620
+High,CVE-2026-33939 в handlebars,trivy,CVE-2026-33939,Node.js:handlebars@4.7.7,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-33939,11b27f7bf978
+High,CVE-2026-33940 в handlebars,trivy,CVE-2026-33940,Node.js:handlebars@4.7.7,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-33940,d9a32bd5b015
+High,CVE-2026-33941 в handlebars,trivy,CVE-2026-33941,Node.js:handlebars@4.7.7,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-33941,5525fac37edc
+High,CVE-2026-3520 в multer,trivy,CVE-2026-3520,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-3520,212b7d082838
+High,CVE-2026-44001 в vm2,trivy,CVE-2026-44001,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-44001,f7517f79bf11
+High,CVE-2026-44004 в vm2,trivy,CVE-2026-44004,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-44004,c613d10abc69
+High,CVE-2026-45447 в libssl1.1,trivy,CVE-2026-45447,bkimminich/juice-shop:v17.1.1 (debian 11.10):libssl1.1@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-45447,473dcc5196e0
+High,CVE-2026-45447 в openssl,trivy,CVE-2026-45447,bkimminich/juice-shop:v17.1.1 (debian 11.10):openssl@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-45447,2a20152002f1
+High,CVE-2026-47135 в vm2,trivy,CVE-2026-47135,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-47135,3034cea83026
+High,CVE-2026-47139 в vm2,trivy,CVE-2026-47139,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-47139,858ae256219c
+High,CVE-2026-47209 в vm2,trivy,CVE-2026-47209,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-47209,e57a7974cc4d
+High,CVE-2026-47683 в vm2,trivy,CVE-2026-47683,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-47683,1a452212da33
+High,CVE-2026-4800 в lodash,trivy,CVE-2026-4800,Node.js:lodash@4.17.21,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-4800,5d6e5d1b16b3
+High,CVE-2026-4867 в path-to-regexp,trivy,CVE-2026-4867,Node.js:path-to-regexp@0.1.7,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-4867,803a4320f517
+High,CVE-2026-48779 в ws,trivy,CVE-2026-48779,Node.js:ws@7.4.6,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-48779,3dc62c017901
+High,CVE-2026-48779 в ws,trivy,CVE-2026-48779,Node.js:ws@8.17.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-48779,34c5b4a03c98
+High,CVE-2026-5079 в multer,trivy,CVE-2026-5079,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-5079,fe30158bd680
+High,CVE-2026-59725 в engine.io,trivy,CVE-2026-59725,Node.js:engine.io@4.1.2,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-59725,187dd26f432f
+High,CVE-2026-59869 в js-yaml,trivy,CVE-2026-59869,Node.js:js-yaml@3.14.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-59869,2b3b1e14655c
+High,CVE-2026-59874 в tar,trivy,CVE-2026-59874,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-59874,b2d61c20d835
+High,CVE-2026-59874 в tar,trivy,CVE-2026-59874,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-59874,744bafaf1662
+High,CVE-2026-69152 в brace-expansion,trivy,CVE-2026-69152,Node.js:brace-expansion@1.1.11,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-69152,5c30c3f4cfe3
+High,CVE-2026-69152 в brace-expansion,trivy,CVE-2026-69152,Node.js:brace-expansion@2.0.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-69152,b6f9aa87ee19
+High,CVE-2026-69185 в socket.io-parser,trivy,CVE-2026-69185,Node.js:socket.io-parser@4.0.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-69185,c74e21411038
+High,CVE-2026-69192 в ip-address,trivy,CVE-2026-69192,Node.js:ip-address@9.0.5,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-69192,a06fa6cdfb88
+High,CVE-2026-73566 в tar,trivy,CVE-2026-73566,Node.js:tar@4.4.19,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-73566,1e30c59ffb62
+High,CVE-2026-73566 в tar,trivy,CVE-2026-73566,Node.js:tar@6.2.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-73566,d75456bfcea8
+High,CVE-2026-77078 в multer,trivy,CVE-2026-77078,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-77078,9a09ed3b6e5f
+High,CVE-2026-82333 в multer,trivy,CVE-2026-82333,Node.js:multer@1.4.5-lts.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-82333,33f2722865bf
+High,CVE-2026-84375 в js-yaml,trivy,CVE-2026-84375,Node.js:js-yaml@3.14.1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-84375,170e08ef25dc
+High,CVE-2026-84782 в libssl1.1,trivy,CVE-2026-84782,bkimminich/juice-shop:v17.1.1 (debian 11.10):libssl1.1@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-84782,9932c4c64525
+High,CVE-2026-84782 в openssl,trivy,CVE-2026-84782,bkimminich/juice-shop:v17.1.1 (debian 11.10):openssl@1.1.1w-0+deb11u1,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-84782,e0b66a7de50c
+High,CVE-2026-87776 в compression,trivy,CVE-2026-87776,Node.js:compression@1.7.4,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-87776,70a041b058d7
+High,CVE-2026-92942 в vm2,trivy,CVE-2026-92942,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-92942,986d10910ab0
+High,CVE-2026-92950 в vm2,trivy,CVE-2026-92950,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-92950,04e21580eac1
+High,CVE-2026-92958 в vm2,trivy,CVE-2026-92958,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-92958,fa30afd99102
+High,CVE-2026-92959 в vm2,trivy,CVE-2026-92959,Node.js:vm2@3.9.17,30,2027-01-03,https://avd.aquasec.com/nvd/cve-2026-92959,0d19bea6a8c0
+High,GHSA-5p4m-2wfm-xmqj в js-yaml,trivy,GHSA-5p4m-2wfm-xmqj,Node.js:js-yaml@3.14.1,30,2027-01-03,https://github.com/advisories/GHSA-5p4m-2wfm-xmqj,ccfffdfca4c4
+High,GHSA-v836-6xw4-9cx3 в vm2,trivy,GHSA-v836-6xw4-9cx3,Node.js:vm2@3.9.17,30,2027-01-03,https://github.com/advisories/GHSA-v836-6xw4-9cx3,1961e229bec1
+High,NSWG-ECO-17 в jsonwebtoken,trivy,NSWG-ECO-17,Node.js:jsonwebtoken@0.1.0,30,2027-01-03,,435c387dbd39
+High,NSWG-ECO-17 в jsonwebtoken,trivy,NSWG-ECO-17,Node.js:jsonwebtoken@0.4.0,30,2027-01-03,,188f35513bdb
+High,NSWG-ECO-428 в base64url,trivy,NSWG-ECO-428,Node.js:base64url@0.0.6,30,2027-01-03,https://hackerone.com/reports/321687,b170f6c9a55f
+Medium,Content Security Policy (CSP) Header Not Set,zap,,http://127.0.0.1:3000,90,2027-03-04,<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</p><p>https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</p><p>https://www.w3.org/TR/CSP/</p><p>https://w3c.github.io/webappsec-csp/</p><p>https://web.dev/articles/csp</p><p>https://caniuse.com/#feat=contentsecuritypolicy</p><p>https://content-security-policy.com/</p>,c665fb9584b0
+Medium,Cross-Domain Misconfiguration,zap,,http://127.0.0.1:3000,90,2027-03-04,<p>https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy</p>,d0e8953c8d55
+Medium,Prometheus Metrics - Detect,nuclei,,http://127.0.0.1:3000/metrics,90,2027-03-04,"https://github.com/prometheus/prometheus,https://hackerone.com/reports/1026196",d6b169467a51
+Low,Cross-Domain JavaScript Source File Inclusion,zap,,http://127.0.0.1:3000,180,2027-06-02,829,9a5bbd163fa0
+Low,Cross-Origin-Embedder-Policy Header Missing or Invalid,zap,,http://127.0.0.1:3000,180,2027-06-02,<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy</p>,bee8bd05bda4
+Low,Cross-Origin-Opener-Policy Header Missing or Invalid,zap,,http://127.0.0.1:3000,180,2027-06-02,<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Opener-Policy</p>,61788ca59b36
+Low,Dangerous JS Functions,zap,,http://127.0.0.1:3000,180,2027-06-02,<p>https://v17.angular.io/guide/security</p>,40173ba53ba5
+Low,Deprecated Feature Policy Header Set,zap,,http://127.0.0.1:3000,180,2027-06-02,<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy</p><p>https://scotthelme.co.uk/goodbye-feature-policy-and-hello-permissions-policy/</p>,3c6f50738aca
+Low,Timestamp Disclosure - Unix,zap,,http://127.0.0.1:3000,180,2027-06-02,<p>https://cwe.mitre.org/data/definitions/200.html</p>,f58af852beff
+Info,Add DOM EventListener - Detection,nuclei,,http://127.0.0.1:3000,365,2027-12-04,https://portswigger.net/web-security/dom-based/controlling-the-web-message-source,a344527e1f6f
+Info,Deprecated Feature-Policy Header - Detection,nuclei,,http://127.0.0.1:3000,365,2027-12-04,"https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Feature-Policy,https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy,https://www.w3.org/TR/permissions-policy-1/,https://github.com/w3c/webappsec-permissions-policy/blob/main/permissions-policy-explainer.md",11e3099163c0
+Info,FingerprintHub Technology Fingerprint,nuclei,,http://127.0.0.1:3000,365,2027-12-04,https://github.com/0x727/FingerprintHub,1116be8aa86e
+Info,HTTP Missing Security Headers,nuclei,,http://127.0.0.1:3000,365,2027-12-04,,ee74ac3a750b
+Info,Missing Subresource Integrity,nuclei,,http://127.0.0.1:3000/,365,2027-12-04,"https://cheatsheetseries.owasp.org/cheatsheets/Third_Party_Javascript_Management_Cheat_Sheet.html#subresource-integrity,https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity",5e2cdc347f37
+Info,Modern Web Application,zap,,http://127.0.0.1:3000,365,2027-12-04,-1,45e6130540ae
+Info,Non-Storable Content,zap,,http://127.0.0.1:3000,365,2027-12-04,<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>,a57277102f1d
+Info,OWASP Juice Shop,nuclei,,http://127.0.0.1:3000,365,2027-12-04,,03333b1ac656
+Info,Public Swagger API - Detect,nuclei,,http://127.0.0.1:3000/api-docs/swagger.yaml,365,2027-12-04,https://swagger.io/,6b15944d2b4a
+Info,Storable and Cacheable Content,zap,,http://127.0.0.1:3000,365,2027-12-04,<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>,23afda3a4b30
+Info,Storable but Non-Cacheable Content,zap,,http://127.0.0.1:3000,365,2027-12-04,<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>,4cb56829f3ef
+Info,X-Recruiting Header,nuclei,,http://127.0.0.1:3000,365,2027-12-04,https://webtechsurvey.com/response-header/x-recruiting,9ef13e383fe0
+Info,noVNC Login Panel - Detect,nuclei,,http://127.0.0.1:6080/vnc.html,365,2027-12-04,,33fc4e1e5620
+Info,robots.txt endpoint prober,nuclei,,http://127.0.0.1:3000/robots.txt,365,2027-12-04,,77c4dd7a5f6f
+Info,robots.txt file,nuclei,,http://127.0.0.1:3000/robots.txt,365,2027-12-04,,6f46cc4479b1
+Info,security.txt File,nuclei,,http://127.0.0.1:3000/.well-known/security.txt,365,2027-12-04,"https://securitytxt.org/,https://community.turgensec.com/security-txt-progress-in-ethical-security-research/",e4b94763f777
