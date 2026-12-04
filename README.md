@@ -139,11 +139,17 @@ SLA на устранение по критичности:
 
 Проверено частично / не вживую (честно):
 
-- DefectDojo и `defectdojo_import.py` против живого API: полный стек DefectDojo
-  тяжёлый, поэтому боевой импорт в работающий DefectDojo в этом прогоне не
-  подтверждён end-to-end. Скрипт написан под REST API DefectDojo v2
-  (`reimport-scan` и ручное создание находок), токен берётся только из
-  переменной окружения. Инструкция по запуску в `automation/README.md`.
+- DefectDojo и `defectdojo_import.py` против живого API: стек поднимался
+  локально (postgres, redis, initializer, uwsgi, celery, nginx). БД
+  инициализировалась, uwsgi стартовал штатно, но nginx в упрощённом compose
+  отдавал 502 (связка nginx и uwsgi по сокету требует точной конфигурации из
+  официального docker-compose DefectDojo). Поэтому боевой импорт в работающий
+  DefectDojo в этом прогоне не подтверждён end-to-end. Для гарантированного
+  стека используйте официальный docker-compose DefectDojo, а профиль `dojo`
+  здесь рассматривайте как упрощённый пример. Скрипт `defectdojo_import.py`
+  написан под REST API DefectDojo v2 (`reimport-scan` и ручное создание
+  находок), токен берётся только из переменной окружения. Инструкция в
+  `automation/README.md`.
 
 ## Безопасность репозитория
 
