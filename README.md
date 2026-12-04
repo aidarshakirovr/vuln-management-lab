@@ -171,3 +171,7 @@ SLA на устранение по критичности:
 - Токен DefectDojo только из переменной окружения `DEFECTDOJO_TOKEN`.
 - Пример CI в `docs/ci.yml.example`, actions закреплены по commit SHA.
   Рабочие workflow намеренно не добавлены в `.github/workflows`.
+
+## Сообщения об уязвимостях
+
+Уязвимости Juice Shop здесь учебные. Если нашли проблему в скриптах автоматизации, CI или документации, смотрите [SECURITY.md](SECURITY.md).
