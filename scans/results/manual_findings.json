@@ -1,0 +1,81 @@
+{
+  "findings": [
+    {
+      "title": "F-01. Обход аутентификации через SQL-инъекцию в форме входа",
+      "severity": "Critical",
+      "description": "Параметр email в POST /rest/user/login подставляется в SQL без параметризации. Payload ' OR 1=1-- выдаёт JWT администратора. OWASP A03:2021 Injection. CVSS 9.8.",
+      "mitigation": "Использовать параметризованные запросы/ORM, bcrypt/argon2 для паролей, единообразный 401.",
+      "references": "https://owasp.org/Top10/A03_2021-Injection/",
+      "cwe": 89,
+      "cvssv3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cvssv3_score": 9.8,
+      "verified": true
+    },
+    {
+      "title": "F-02. UNION SQL-инъекция в поиске товаров (утечка учётных записей)",
+      "severity": "Critical",
+      "description": "Параметр q в GET /rest/products/search допускает UNION SELECT из Users. Утекают email и MD5-хеши паролей. OWASP A03:2021. CVSS 8.2.",
+      "mitigation": "Параметризованный LIKE через ORM, отключить вывод ошибок СУБД.",
+      "references": "https://owasp.org/Top10/A03_2021-Injection/",
+      "cwe": 89,
+      "cvssv3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+      "cvssv3_score": 8.2,
+      "verified": true
+    },
+    {
+      "title": "F-03. Повышение привилегий при регистрации (mass assignment роли admin)",
+      "severity": "High",
+      "description": "POST /api/Users/ принимает поле role из тела запроса. Аноним создаёт учётку с role=admin. OWASP API3:2023 / A04. CVSS 9.1.",
+      "mitigation": "Белый список полей, роль назначать только на сервере.",
+      "references": "https://owasp.org/API-Security/editions/2023/en/0xa3-broken-object-property-level-authorization/",
+      "cwe": 915,
+      "cvssv3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cvssv3_score": 9.1,
+      "verified": true
+    },
+    {
+      "title": "F-04. Доступ к чужой корзине (IDOR / BOLA)",
+      "severity": "High",
+      "description": "GET /rest/basket/{id} не проверяет владельца. Аутентифицированный пользователь читает корзину UserId=1. OWASP API1:2023 / A01. CVSS 7.1.",
+      "mitigation": "Сверять UserId объекта с id из JWT на сервере.",
+      "references": "https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/",
+      "cwe": 639,
+      "cvssv3": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "cvssv3_score": 7.1,
+      "verified": true
+    },
+    {
+      "title": "F-05. Доступ к внутренним файлам: листинг /ftp и poison null byte",
+      "severity": "High",
+      "description": "GET /ftp отдаёт листинг. Фильтр расширений обходится через %2500: читается package.json.bak. OWASP A01/A05. CVSS 7.5.",
+      "mitigation": "Отключить листинг, отвергать null-байт, хранить бэкапы вне веб-корня.",
+      "references": "https://owasp.org/Top10/A01_2021-Broken_Access_Control/",
+      "cwe": 22,
+      "cvssv3": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cvssv3_score": 7.5,
+      "verified": true
+    },
+    {
+      "title": "F-06. Чувствительные данные в JWT и слабое хеширование паролей (MD5)",
+      "severity": "Medium",
+      "description": "JWT содержит password (MD5), role, totpSecret. OWASP A02 / API2. CVSS 6.5.",
+      "mitigation": "Минимальный payload JWT (id, role), argon2/bcrypt вместо MD5.",
+      "references": "https://owasp.org/Top10/A02_2021-Cryptographic_Failures/",
+      "cwe": 522,
+      "cvssv3": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "cvssv3_score": 6.5,
+      "verified": true
+    },
+    {
+      "title": "F-07. Security misconfiguration: нет CSP/HSTS, открытый CORS",
+      "severity": "Medium",
+      "description": "Отсутствуют Content-Security-Policy и Strict-Transport-Security, Access-Control-Allow-Origin: *. Подтверждено ZAP baseline. OWASP A05. CVSS 4.2.",
+      "mitigation": "helmet CSP+HSTS, CORS только для доверенных источников, Permissions-Policy.",
+      "references": "https://owasp.org/Top10/A05_2021-Security_Misconfiguration/",
+      "cwe": 693,
+      "cvssv3": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N",
+      "cvssv3_score": 4.2,
+      "verified": true
+    }
+  ]
+}

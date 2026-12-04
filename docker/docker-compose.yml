@@ -1,12 +1,12 @@
-# Локальный стенд для управления уязвимостями.
+# Локальный стенд: учебная мишень OWASP Juice Shop.
 # Всё слушает только на 127.0.0.1, наружу ничего не публикуется.
 #
-# juice-shop  - заведомо уязвимое веб-приложение (мишень для анализа),
-# defectdojo  - платформа учёта дефектов безопасности (по желанию, тяжёлая).
+# DefectDojo в этот файл больше не встроен упрощённым стеком:
+# для учёта дефектов используйте официальный docker-compose
+# DefectDojo 3.5.400 (см. docs/defectdojo.md). Живой импорт
+# на официальной сборке подтверждён (docs/proof/).
 #
-# Запуск только мишени:    docker compose up -d juice-shop
-# Запуск вместе с DefectDojo: docker compose --profile dojo up -d
-#
+# Запуск мишени:  docker compose up -d
 # ВНИМАНИЕ: это учебная мишень. Не выставляйте её в интернет.
 
 services:
@@ -23,90 +23,3 @@ services:
       interval: 15s
       timeout: 5s
       retries: 5
-
-  # --- DefectDojo (по профилю dojo) ---------------------------------------
-  # Минимальный набор сервисов официального docker-compose DefectDojo.
-  # Полный стек тяжёлый (postgres + redis + uwsgi + nginx + celery),
-  # на слабой машине поднимается несколько минут. Если ресурсов мало,
-  # запускайте только juice-shop, а импорт находок в DefectDojo
-  # выполняйте позже по инструкции в automation/README.
-  postgres:
-    image: postgres:17.2-alpine
-    profiles: ["dojo"]
-    restart: unless-stopped
-    environment:
-      POSTGRES_DB: defectdojo
-      POSTGRES_USER: defectdojo
-      POSTGRES_PASSWORD: defectdojo
-    volumes:
-      - dd_pg:/var/lib/postgresql/data
-    expose:
-      - "5432"
-
-  redis:
-    image: redis:7.4-alpine
-    profiles: ["dojo"]
-    restart: unless-stopped
-    volumes:
-      - dd_redis:/data
-    expose:
-      - "6379"
-
-  dojo-initializer:
-    image: defectdojo/defectdojo-django:2.39.0
-    profiles: ["dojo"]
-    depends_on:
-      - postgres
-      - redis
-    environment:
-      DD_DATABASE_URL: postgresql://defectdojo:defectdojo@postgres:5432/defectdojo
-      DD_CELERY_BROKER_URL: redis://redis:6379/0
-      DD_ADMIN_USER: admin
-      DD_ADMIN_PASSWORD: admin1234
-      DD_INITIALIZE: "true"
-    entrypoint: ["/entrypoint-initializer.sh"]
-
-  dojo-uwsgi:
-    image: defectdojo/defectdojo-django:2.39.0
-    profiles: ["dojo"]
-    restart: unless-stopped
-    depends_on:
-      - postgres
-      - redis
-      - dojo-initializer
-    environment:
-      DD_DATABASE_URL: postgresql://defectdojo:defectdojo@postgres:5432/defectdojo
-      DD_CELERY_BROKER_URL: redis://redis:6379/0
-      DD_ALLOWED_HOSTS: "*"
-    entrypoint: ["/entrypoint-uwsgi.sh"]
-    expose:
-      - "8080"
-
-  dojo-celeryworker:
-    image: defectdojo/defectdojo-django:2.39.0
-    profiles: ["dojo"]
-    restart: unless-stopped
-    depends_on:
-      - postgres
-      - redis
-    environment:
-      DD_DATABASE_URL: postgresql://defectdojo:defectdojo@postgres:5432/defectdojo
-      DD_CELERY_BROKER_URL: redis://redis:6379/0
-    entrypoint: ["/entrypoint-celery-worker.sh"]
-
-  dojo-nginx:
-    image: defectdojo/defectdojo-nginx:2.39.0
-    profiles: ["dojo"]
-    restart: unless-stopped
-    depends_on:
-      - dojo-uwsgi
-    environment:
-      DD_UWSGI_HOST: dojo-uwsgi
-      DD_UWSGI_PORT: "8080"
-    ports:
-      # Веб-интерфейс DefectDojo: http://127.0.0.1:8080
-      - "127.0.0.1:8080:8080"
-
-volumes:
-  dd_pg:
-  dd_redis:

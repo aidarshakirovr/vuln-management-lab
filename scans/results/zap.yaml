@@ -34,6 +34,13 @@ jobs:
 - parameters:
     reportDescription: ''
     reportDir: /zap/wrk/
+    reportFile: zap_baseline.xml
+    reportTitle: ZAP Scanning Report
+    template: traditional-xml
+  type: report
+- parameters:
+    reportDescription: ''
+    reportDir: /zap/wrk/
     reportFile: zap_baseline.json
     reportTitle: ZAP Scanning Report
     template: traditional-json

@@ -1,0 +1,36 @@
+{
+  "total": 326,
+  "by_severity": {
+    "Critical": 54,
+    "High": 238,
+    "Medium": 5,
+    "Low": 6,
+    "Info": 23
+  },
+  "tests": [
+    {
+      "test_id": 1,
+      "title": "ZAP baseline Juice Shop",
+      "test_type": 104,
+      "scan_type": "ZAP Scan"
+    },
+    {
+      "test_id": 2,
+      "title": "Nuclei Juice Shop",
+      "test_type": 291,
+      "scan_type": "Nuclei Scan"
+    },
+    {
+      "test_id": 3,
+      "title": "Trivy image Juice Shop",
+      "test_type": 361,
+      "scan_type": "Trivy Scan"
+    },
+    {
+      "test_id": 4,
+      "title": "Manual AppSec findings (F-01..F-07)",
+      "test_type": 3,
+      "scan_type": null
+    }
+  ]
+}

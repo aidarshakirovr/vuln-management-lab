@@ -20,7 +20,7 @@
 flowchart LR
     subgraph local["Локальный стенд (127.0.0.1)"]
         JS["OWASP Juice Shop\n:3000 (мишень)"]
-        DD["DefectDojo\n:8080 (учёт дефектов)"]
+        DD["DefectDojo 3.5.400\n:8080 (офиц. compose)"]
     end
 
     subgraph tools["Инструменты анализа"]
@@ -48,12 +48,12 @@ flowchart LR
 ## Структура репозитория
 
 ```
-docker/        docker-compose: Juice Shop (+ DefectDojo по профилю dojo)
+docker/        docker-compose: Juice Shop (мишень на 127.0.0.1)
+docs/          DefectDojo (официальный стенд), proof живого импорта, пример CI
 reports/       ручные находки, отчёты для разработчиков (RU)
 scans/         конфиги и реальные (обрезанные) выгрузки ZAP / Nuclei / Trivy
 automation/    aggregate.py (нормализация находок) + defectdojo_import.py
 tests/         pytest на автоматизацию, с фикстурами
-docs/          пример CI (ci.yml.example), actions закреплены по SHA
 ```
 
 ## Быстрый старт
@@ -80,11 +80,16 @@ python3 aggregate.py \
   --out-csv ../scans/results/summary.csv \
   --out-md ../scans/results/summary.md
 
-# 4. (по желанию) Поднять DefectDojo и загрузить находки
-cd ../docker && docker compose --profile dojo up -d
-export DEFECTDOJO_TOKEN=xxxx   # из DefectDojo: Settings -> API v2 Key
-python3 ../automation/defectdojo_import.py --engagement 1 \
-  --scan-type "ZAP Scan" --reimport-scan ../scans/results/zap_baseline.json
+# 4. (по желанию) Официальный DefectDojo + импорт находок
+#    Полная инструкция: docs/defectdojo.md
+#    Кратко: клонировать DefectDojo 3.5.400, docker compose up -d,
+#    взять токен через /api/v2/api-token-auth/, затем:
+export DEFECTDOJO_TOKEN=xxxx
+export DEFECTDOJO_URL=http://127.0.0.1:8080
+python3 automation/defectdojo_import.py --bootstrap \
+  --product "Juice Shop Lab" --engagement "AppSec sprint 1"
+python3 automation/defectdojo_import.py --engagement-id 1 \
+  --scan-type "ZAP Scan" --import-scan scans/results/zap_baseline.xml
 ```
 
 ## Находки (ручной анализ)
@@ -132,24 +137,21 @@ SLA на устранение по критичности:
 
 - F-01 ... F-07, все семь ручных находок (curl против 127.0.0.1:3000).
 - Сканы ZAP baseline, Nuclei и Trivy выполнены реально, выгрузки лежат в
-  `scans/results/` (обрезаны по объёму: Trivy оставлен по Critical/High).
+  `scans/results/` (ZAP дополнительно сохранён в XML для парсера DefectDojo;
+  Trivy обрезан по Critical/High).
 - `aggregate.py` прогнан на реальных выгрузках, сводка сформирована.
 - Юнит-тесты `pytest` проходят (на фикстурах).
-- `docker-compose.yml` валиден для обоих профилей (`docker compose config`).
+- `docker-compose.yml` мишени валиден (`docker compose config`).
+- **DefectDojo 3.5.400 (официальный docker-compose)** поднят локально на
+  127.0.0.1:8080. Через API созданы product/engagement, импортированы
+  ZAP (12), Nuclei (20), Trivy (287) и 7 ручных находок. Итого **326**
+  findings. Скриншоты UI и JSON-ответы API: [docs/proof/](docs/proof/).
+  Инструкция: [docs/defectdojo.md](docs/defectdojo.md).
 
-Проверено частично / не вживую (честно):
+Не требуется / не делалось:
 
-- DefectDojo и `defectdojo_import.py` против живого API: стек поднимался
-  локально (postgres, redis, initializer, uwsgi, celery, nginx). БД
-  инициализировалась, uwsgi стартовал штатно, но nginx в упрощённом compose
-  отдавал 502 (связка nginx и uwsgi по сокету требует точной конфигурации из
-  официального docker-compose DefectDojo). Поэтому боевой импорт в работающий
-  DefectDojo в этом прогоне не подтверждён end-to-end. Для гарантированного
-  стека используйте официальный docker-compose DefectDojo, а профиль `dojo`
-  здесь рассматривайте как упрощённый пример. Скрипт `defectdojo_import.py`
-  написан под REST API DefectDojo v2 (`reimport-scan` и ручное создание
-  находок), токен берётся только из переменной окружения. Инструкция в
-  `automation/README.md`.
+- Публикация DefectDojo наружу (намеренно только localhost).
+- Активный GitHub Actions workflow (пример лежит в `docs/ci.yml.example`).
 
 ## Безопасность репозитория
 
