@@ -14,6 +14,16 @@
 > предназначен для публикации в интернет. Все атаки выполнялись против
 > собственного локального стенда.
 
+## Как выглядит учёт в DefectDojo
+
+Живой импорт в официальный DefectDojo 3.5.400: ZAP (12), Nuclei (20), Trivy (287) и 7 ручных находок, итого 326 findings.
+
+![Продукт в DefectDojo](docs/proof/defectdojo-product.png)
+
+![Engagement в DefectDojo](docs/proof/defectdojo-engagement.png)
+
+![Находки в DefectDojo](docs/proof/defectdojo-findings.png)
+
 ## Архитектура
 
 ```mermaid
