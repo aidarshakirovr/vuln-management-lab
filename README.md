@@ -1,5 +1,7 @@
 # vuln-management-lab
 
+[![CI](https://github.com/aidarshakirovr/vuln-management-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/aidarshakirovr/vuln-management-lab/actions/workflows/ci.yml)
+
 Учебный стенд по управлению уязвимостями: разворачиваем заведомо уязвимое
 веб-приложение, находим в нём дефекты вручную и сканерами, оформляем отчёты
 для разработчиков, автоматизируем агрегацию находок и учёт в DefectDojo.
