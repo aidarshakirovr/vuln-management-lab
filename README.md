@@ -163,14 +163,12 @@ SLA на устранение по критичности:
 Не требуется / не делалось:
 
 - Публикация DefectDojo наружу (намеренно только localhost).
-- Активный GitHub Actions workflow (пример лежит в `docs/ci.yml.example`).
 
 ## Безопасность репозитория
 
 - Секретов в репозитории нет, перед публикацией прогнан `gitleaks`.
 - Токен DefectDojo только из переменной окружения `DEFECTDOJO_TOKEN`.
-- Пример CI в `docs/ci.yml.example`, actions закреплены по commit SHA.
-  Рабочие workflow намеренно не добавлены в `.github/workflows`.
+- CI: рабочий workflow `.github/workflows/ci.yml` запускает pytest, actions закреплены по commit SHA. Ранний пример сохранён в `docs/ci.yml.example`.
 
 ## Сообщения об уязвимостях
 
